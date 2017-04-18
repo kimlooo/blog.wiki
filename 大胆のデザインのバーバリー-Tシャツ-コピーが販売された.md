@@ -1,0 +1,5 @@
+漫画家の漫画作品の全ページの絵をプリントしてTシャツ化させる作品バーバリー Tシャツ コピー<strong><a href="http://www.subcopy.com/">http://www.subcopy.com/</a></strong>化が発足した。作品の連載再開に合わせてローンチされたプロジェクトで、Tシャツにしたいページが掲載されている巻やカラー、サイズなどを自由に選ぶことが可能。
+<div style="text-align:center"><img src="http://www.subcopy.com/temp/1480891089545822529.jpg" alt="http://www.subcopy.com/temp/1480891089545822529.jpg"></div>
+彼は作品によって大胆に絵柄を変える漫画家で、独特のタッチで表現された世界観は国内だけでなく国外でも人気を集めている。今回立ち上げられたプロジェクトでは、同氏の全作品全ページをバーバリー Tシャツ コピーにすることができ、第1弾では1月27日に発売された<strong><a href="http://www.subcopy.com/brand-21-c0.html">バーバリー Tシャツ コピー</a></strong>を販売。全10色から好きなカラーを選ぶことができる。
+
+Tシャツの受注期間は3月28日までで、公式サイトにはの編集担当がセレクトしたページのTシャツも販売されている。初期の作品の購入ページが準備されている。<table cellspacing="0" cellpadding="0" width="235" border="0"><colgroup><col width="235"></colgroup><tbody><tr height="19">  <td class="xl66" style="height:14.25pt;width:176pt" width="235" height="19">http://copyky.net/</td></tr></tbody></table>
